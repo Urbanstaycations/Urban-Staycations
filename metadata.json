@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Restaurant & Reservations",
+  "description": "A luxury modern restaurant reservation system with live table availability booking and secure manager dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
